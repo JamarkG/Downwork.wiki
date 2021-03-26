@@ -9,5 +9,5 @@ Features:
 4. Reviews: Users can leave reviews on Experts' profiles. Experts can leave reviews on Users' profiles.
 5. Search: Users can search for Experts based on their name, description, course names
 
-BONUS
+Bonus
 1. Scheduling happens through Calendly API
