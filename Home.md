@@ -2,7 +2,7 @@ Welcome to the Mark Gregory's solo React project in week 16 of App Academy. This
 
 **Features:**
 1. User Profiles
-2. Posted Classes: Experts can post classes with available dates at pre-determined prices that users can purchase.
+2. Post Classes: Experts can post classes with available dates at pre-determined prices that users can purchase.
 3. Transactions: Users can click to buy a live session with an expert. After purchase, upcoming classes are displayed on user & expert profiles with video link.
 4. Reviews: Users can leave reviews on Experts' classes they bought and completed which will be displayed on the Experts' profiles. Experts can leave reviews on Users' profiles.
 5. Search: Users can search for Experts and Classes based on the name, description of either
