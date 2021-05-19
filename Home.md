@@ -1,11 +1,8 @@
-Welcome to the Mark Gregory's solo React project in week 16 of App Academy. This project/website is a unique spin on Upwork, the freelance talent website. 
+Welcome to my solo React project from Week 16 of App Academy. This project/website is a unique spin on Upwork, the freelance talent website, where users can buy classes instead of projects. 
 
 **Features:**
-1. User Profiles
-2. Post Classes: Experts can post classes with available dates at pre-determined prices that users can purchase.
-3. Transactions: Users can click to buy a live session with an expert. After purchase, upcoming classes are displayed on user & expert profiles with video link.
-4. Reviews: Users can leave reviews on Experts' classes they bought and completed which will be displayed on the Experts' profiles. Experts can leave reviews on Users' profiles.
-5. Search: Users can search for Experts and Classes based on the name, description of either
-
-Bonus
-1. Scheduling happens through Calendly API
+1. User authentication & profile
+2. Experts can post classes
+3. Users can search for Experts and Classes by name and description
+3. Users can a class which is then displayed in both the user & class expert profiles with class details.
+5. Users can leave reviews on classes they bought, which then get displayed on the class Expert's profile. Experts can leave reviews on Users' profiles.
